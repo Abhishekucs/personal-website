@@ -42,7 +42,7 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="mb-12 grid grid-cols-1 gap-y-5 gap-x-6 sm:grid-cols-3">
+      <section className="mb-12 grid grid-cols-2 gap-y-5 gap-x-6 sm:grid-cols-3">
         <SocialLink label="X" value="mabhi1999" href={LINKS.x} />
         <SocialLink
           label="Instagram"
