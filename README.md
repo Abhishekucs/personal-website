@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abhishek Kumar - Personal Website
 
-## Getting Started
+A minimal personal site built with Next.js, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customize
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Profile picture
 
-## Learn More
+Replace [`public/profile.png`](public/profile.png) with your photo. Keep the same filename, or update the `src` in [`app/page.tsx`](app/page.tsx).
 
-To learn more about Next.js, take a look at the following resources:
+Recommended size: at least 80x80px (displayed at 40x40px).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Links
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All placeholder URLs live at the top of [`app/page.tsx`](app/page.tsx) in the `LINKS` object. Update handles and URLs for:
 
-## Deploy on Vercel
+- X, Instagram, LinkedIn, Calendar, Email
+- Invook, IIT JEE, CodeChef, Amazon, Y Combinator, Carpedium
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### About me
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Edit the paragraph copy in [`app/page.tsx`](app/page.tsx).
+
+### Brand icons
+
+Inline link badges are in [`components/BrandBadge.tsx`](components/BrandBadge.tsx). Swap letter/color badges for real favicons in [`public/icons/`](public/icons/) when ready.
+
+## Build
+
+```bash
+npm run build
+npm start
+```
+
+## Design
+
+- Background: `#171717`
+- Text: `#ffffff`
+- Font sizes: 16px (body, links, name), 14px (labels, footer)
+- Font weights: 400 (normal), 500 (medium, name only)

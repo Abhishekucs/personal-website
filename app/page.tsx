@@ -1,65 +1,173 @@
 import Image from "next/image";
+import { BrandBadge } from "@/components/BrandBadge";
+import { InlineLink } from "@/components/InlineLink";
+import { SocialLink } from "@/components/SocialLink";
+
+// TODO: Replace placeholder URLs with real links.
+const LINKS = {
+  x: "https://x.com/mabhi1999",
+  instagram: "https://www.instagram.com/whysinuu/",
+  linkedin: "https://www.linkedin.com/in/abhishek-kumar-1b8a13151",
+  calendar: "#",
+  email: "mailto:abhishek@thinkingsoundlab.com",
+  invook: "#",
+  iitJee: "#",
+  codeChef: "#",
+  amazon: "#",
+  yCombinator: "#",
+  carpedium: "#",
+} as const;
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <div className="mx-auto flex min-h-full w-full max-w-[720px] flex-col px-6 py-20 sm:px-10">
+      <header className="mb-10 flex items-center gap-3">
+        <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full bg-[#2a2a2a]">
+          <Image
+            src="/profile.png"
+            alt="Abhishek Kumar"
+            width={40}
+            height={40}
+            className="h-full w-full object-cover"
+            priority
+          />
+        </div>
+        <div className="flex flex-col gap-0.5">
+          <h1 className="text-[16px] leading-[1.65] font-medium text-fg">
+            Abhishek Kumar
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="text-[14px] leading-[1.4] text-muted-strong">
+            Co-founder, Invook
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      </header>
+
+      <section className="mb-12 grid grid-cols-1 gap-y-5 gap-x-6 sm:grid-cols-3">
+        <SocialLink label="X" value="mabhi1999" href={LINKS.x} />
+        <SocialLink
+          label="Instagram"
+          value="whysinuu"
+          href={LINKS.instagram}
+        />
+        <SocialLink
+          label="LinkedIn"
+          value="abhishek-kumar"
+          href={LINKS.linkedin}
+        />
+        <SocialLink
+          label="Calendar"
+          value="Book a call"
+          href={LINKS.calendar}
+        />
+        <SocialLink
+          label="Email"
+          value="abhishek@thinkingsoundlab.com"
+          href={LINKS.email}
+          external={false}
+        />
+      </section>
+
+      <section className="mb-16 flex flex-col gap-6 text-pretty">
+        <h2 className="text-[14px] leading-[1.4] text-muted">About me</h2>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          I&apos;m Abhishek Kumar. I started building things at 10, beginning
+          with motorized cardboard trains and quickly moving into code. I have
+          always been an introvert, most at home when I&apos;m quietly making
+          something.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          Through school, I won the International Math Olympiad and a regional
+          drawing award. Those years sharpened a curiosity I never really
+          switched off.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          I later cracked{" "}
+          <InlineLink
+            href={LINKS.iitJee}
+            icon={<BrandBadge src="/icons/iitjee.png" alt="IIT JEE" />}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            IIT JEE
+          </InlineLink>
+          , one of the most competitive engineering entrance exams in the world.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          In college, I co-founded the E-Cell and co-organised{" "}
+          <InlineLink
+            href={LINKS.carpedium}
+            icon={<BrandBadge letter="C" bg="#2563eb" />}
           >
-            Documentation
-          </a>
-        </div>
-      </main>
+            Carpedium
+          </InlineLink>
+          , the North East&apos;s first entrepreneurship summit.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          In my sophomore year, I ran a small t-shirt business and sold around
+          $2,000 worth, my first taste of building something people actually
+          paid for.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          Alongside that, I kept pushing technically. I became a 6-star coder
+          on{" "}
+          <InlineLink
+            href={LINKS.codeChef}
+            icon={<BrandBadge src="/icons/codechef.png" alt="CodeChef" />}
+          >
+            CodeChef
+          </InlineLink>{" "}
+          and graduated with the highest package in my college batch.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          I was offered an SDE role at{" "}
+          <InlineLink
+            href={LINKS.amazon}
+            icon={<BrandBadge src="/icons/amazon.png" alt="Amazon" />}
+          >
+            Amazon
+          </InlineLink>
+          , but turned it down. I wanted to build things on my own terms, so I
+          went into freelance UI/UX and development instead.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          That path eventually led to an invitation to{" "}
+          <InlineLink
+            href={LINKS.yCombinator}
+            icon={
+              <BrandBadge src="/icons/ycombinator.png" alt="Y Combinator" />
+            }
+          >
+            Y Combinator
+          </InlineLink>{" "}
+          Startup School, India.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          Along the way, I got into stock trading and grew a $300k portfolio.
+        </p>
+
+        <p className="text-[16px] leading-[1.65] text-muted-strong">
+          Today I&apos;m building{" "}
+          <InlineLink
+            href={LINKS.invook}
+            icon={<BrandBadge letter="I" bg="#7c3aed" />}
+          >
+            Invook
+          </InlineLink>
+          , a Drive for AI Agents. It gives agents and humans a shared space to
+          store, organise, and search data through natural language.
+        </p>
+      </section>
+
+      <footer className="mt-auto text-[14px] leading-[1.4] text-muted">
+        © 2026 Abhishek Kumar
+      </footer>
     </div>
   );
 }
