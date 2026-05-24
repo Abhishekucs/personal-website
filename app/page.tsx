@@ -3,18 +3,18 @@ import { BrandBadge } from "@/components/BrandBadge";
 import { InlineLink } from "@/components/InlineLink";
 import { SocialLink } from "@/components/SocialLink";
 
-// TODO: Replace placeholder URLs with real links.
+// TODO: Fill in remaining placeholder URLs (iitJee, codeChef, amazon, carpedium).
 const LINKS = {
   x: "https://x.com/mabhi1999",
   instagram: "https://www.instagram.com/whysinuu/",
   linkedin: "https://www.linkedin.com/in/abhishek-kumar-1b8a13151",
-  calendar: "#",
-  email: "mailto:abhishek@thinkingsoundlab.com",
-  invook: "#",
+  email: "mailto:abhishekucskumar@gmail.com",
+  invook: "https://invook.ai",
   iitJee: "#",
   codeChef: "#",
   amazon: "#",
-  yCombinator: "#",
+  yCombinator:
+    "https://www.linkedin.com/posts/abhishek-kumar-1b8a13151_ycombinator-startupschool-startuplife-activity-7451991419273129984-lT6C?utm_source=share&utm_medium=member_desktop&rcm=ACoAACSirlwBi5NmLXb5hQVS6cSwY19oh0H0ft8",
   carpedium: "#",
 } as const;
 
@@ -55,13 +55,8 @@ export default function Home() {
           href={LINKS.linkedin}
         />
         <SocialLink
-          label="Calendar"
-          value="Book a call"
-          href={LINKS.calendar}
-        />
-        <SocialLink
           label="Email"
-          value="abhishek@thinkingsoundlab.com"
+          value="abhishekucskumar@gmail.com"
           href={LINKS.email}
           external={false}
         />
